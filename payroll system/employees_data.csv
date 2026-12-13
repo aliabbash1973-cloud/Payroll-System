@@ -1,0 +1,6 @@
+ID,Name,Contact,Department,Designation,BasicSalary,PresentDays,AbsentDays,AllowancePercent,HouseAllowance,MedicalAllowance,Bonus,DeductionPercent,OtherDeductions
+101,Dr. Ayesha Khan,0300-1234567,0,Associate Professor,180000.00,26,2,0.00,35000.00,15000.00,10000.00,0.00,0.00
+102,Bilal Ahmed,0321-7654321,2,AI Lecturer,95000.00,27,1,0.00,15000.00,8000.00,0.00,0.00,0.00
+103,Sana Tariq,0333-9876543,5,Admin Officer,71500.00,25,3,0.00,10000.00,5000.00,0.00,0.00,500.00
+104,Ali,03330722222,0,Professor,150000.00,0,0,0.00,0.00,0.00,0.00,0.00,0.00
+105,syed hussain abbas,3728387283,0,professor,400000.00,0,0,200.00,7000.00,0.00,0.00,80.00,900.00

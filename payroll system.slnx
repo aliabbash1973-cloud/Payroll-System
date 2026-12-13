@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="payroll system/payroll system.vcxproj" Id="2bd83379-bd2b-44f8-b158-b90fe91b1551" />
+</Solution>

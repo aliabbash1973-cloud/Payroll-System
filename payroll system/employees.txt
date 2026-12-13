@@ -1,0 +1,4 @@
+101|Dr. Ayesha Khan|0300-1234567|0|Associate Professor|180000.00
+102|Bilal Ahmed|0321-7654321|2|AI Lecturer|95000.00
+103|Sana Tariq|0333-9876543|5|Admin Officer|65000.00
+104|Ali|03330722222|0|Professor|150000.00
